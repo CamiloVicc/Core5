@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f3f3f3;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.flex-conten {
+    width: 1080px;
+    margin: 5px;
+}
+
+.flex-conten, .links, .inicio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.inicio {
+    height: 70px;
+    background-color: #222;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.links {
+    list-style-type: none;
+    width: 60%;
+    align-items: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #f3f3f3;
+    font-weight: bold;
+}
+
+
+.boton {
+    height: 30px;
+    width: 100px;
+    color: #fff;
+    background-color: #42def6;
+    border: none;
+    font-weight: bold;
+}
+
+.contenido-principal{ 
+    display:flex;
+}
+
+.fil-2 {
+    flex: 2;
+    margin: 10px;
+    flex-direction: column;
+}
+
+.fil-1 {
+    flex: 1;
+    margin: 10px;
+
+}
+
+.card {
+    background-color: #fff;
+    border: 2px solid #676464;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+
+}
+
+
+.card-head {
+    padding: 15px;
+    background-color: #222;
+    color: #f3f3f3;
+    display: flex;
+    align-items: center;
+    background-color: #42def6;
+}
+
+.card-txt {
+    padding: 12px;
+}
+
+.card-txt h1, 
+.card-txt h2,
+.card-txt h3,
+.card-txt p {
+    margin: 12px 0px;
+}.card h3{
+    margin: 5px ;
+}
+.card-head {
+    height: 65px;
+    margin-bottom: 50px;
+    display: block;
+}
+
+
+.avatar-1 {
+    border-radius: 50%;
+    background-color: #fff;
+    height: 150px;
+    padding: 5px;
+}
+
+.icono1 {
+    height: 15px;
+}
+
+.educacion{
+    border-top: 2px solid #999;
+    padding: 10px;
+}
+
+
+.fecha {
+    color: #2e2d2d83;
+}
+.educacion h3{
+    margin-left: -1px;
+}
+
+.card-lista {
+    padding: 15px;
+    padding-top: 20px;
+    list-style-type: none;
+}
+
+.card-lista-item, 
+.card-lista-item > * {
+    display: flex;
+    align-items: center;
+}
+
+.card-lista-item {
+    margin-bottom: 20px;
+    justify-content: space-between;
+}
+
+.card-lista-item.fs {
+    justify-content: flex-start;
+}
+
+.avatar-2 {
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+    border:1px solid #000000;
+}
+.avatar-3 {
+    height: 55px;
+    border-radius: 35%;
+    border:3px solid #42def6;
+    margin-right: 5px
+}
+
+.icono-a{
+    height:30px;
+    margin-right: 20px;
+    border-radius: 50%;
+}
+.icono-b{
+    height:30px;
+    margin-right: 150px;
+    border-radius: 50%;
+}
+
+.boton, .icono-a, .icono1,.icono-b{
+    cursor: pointer;
+}
+
